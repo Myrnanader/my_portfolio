@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Myrna Nader — Flutter Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+
+/* ================= PINK THEME ================= */
+:root{
+  --bg1:#1a0f1f;
+  --bg2:#2a1333;
+  --accent:#ec4899;
+  --accent2:#f472b6;
+  --text:#ffe4f0;
+  --soft:#fbcfe8;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(120deg,var(--bg1),var(--bg2));
+  color:var(--text);
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 6%;
+  backdrop-filter:blur(10px);
+  background:rgba(255,255,255,0.03);
+  z-index:10;
+}
+.logo{display:flex;gap:12px;align-items:center}
+.logo img{width:42px;height:42px;border-radius:50%}
+.nav-links{display:flex;gap:14px;align-items:center}
+.nav-links a{
+  text-decoration:none;
+  color:var(--text);
+  font-weight:600;
+}
+.cv-btn{
+  background:linear-gradient(90deg,var(--accent2),var(--accent));
+  padding:8px 14px;
+  border-radius:999px;
+  color:#2a1333;
+  font-weight:700;
+}
+
+/* CONTAINER */
+.container{
+  padding:140px 6% 80px;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:40px;
+}
+.title-lg{
+  font-size:48px;
+  font-weight:800;
+}
+.title-lg span{
+  background:linear-gradient(90deg,var(--accent2),var(--accent));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.subtitle{
+  margin-top:12px;
+  font-size:22px;
+  font-weight:600;
+  color:var(--accent2);
+}
+.lead{
+  margin-top:20px;
+  font-size:17px;
+  line-height:1.8;
+  max-width:650px;
+}
+.avatar{
+  width:320px;
+  height:320px;
+  border-radius:50%;
+  overflow:hidden;
+  border:5px solid rgba(236,72,153,0.2);
+  box-shadow:0 20px 60px rgba(236,72,153,.25);
+}
+.avatar img{width:100%;height:100%;object-fit:cover}
+
+/* SECTION */
+section{padding:80px 0}
+.section-title{
+  text-align:center;
+  font-size:24px;
+  color:var(--accent2);
+  margin-bottom:8px;
+}
+.section-sub{
+  text-align:center;
+  color:var(--soft);
+  margin-bottom:30px;
+}
+
+/* EDUCATION */
+.edu-wrapper{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:30px;
+}
+.edu-card{
+  background:rgba(255,255,255,0.04);
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+.edu-card h3{color:var(--accent2);margin-bottom:6px}
+.edu-date{font-size:14px;opacity:.7;margin-bottom:8px}
+
+/* SKILLS */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;
+}
+.skill{
+  background:rgba(255,255,255,0.04);
+  padding:12px;
+  border-radius:12px;
+  text-align:center;
+  font-weight:600;
+}
+
+/* PROJECTS */
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:18px;
+}
+.project{
+  background:rgba(255,255,255,0.04);
+  border-radius:15px;
+  padding:16px;
+  box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+.project h4{color:var(--accent2);margin-bottom:6px}
+
+/* CONTACT */
+.contact{
+  text-align:center;
+}
+.contact a{
+  display:inline-block;
+  margin:10px;
+  color:var(--accent2);
+  font-weight:600;
+  text-decoration:none;
+}
+
+@media(max-width:900px){
+  .hero{flex-direction:column;text-align:center}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="images/profile.jpg">
+    <div>
+      <div><strong>Myrna Nader</strong></div>
+      <small>Flutter Developer</small>
+    </div>
+  </div>
+
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="achievements.html">Achievements</a>
+    <a class="cv-btn" href="Myrna-cv.pdf" download>Download CV</a>
+  </div>
+</nav>
+
+<main class="container">
+
+<section class="hero">
+  <div>
+    <div class="title-lg">Hi — I'm <span>Myrna Nader</span></div>
+    <div class="subtitle">Flutter Mobile Apps Developer</div>
+    <p class="lead">
+      Flutter Developer passionate about building high-performance,
+      scalable mobile applications with clean architecture.
+      Experienced in BLOC, Cubit, Provider, Firebase, and RESTful APIs.
+      Focused on writing maintainable code and delivering beautiful user experiences.
+    </p>
+  </div>
+
+  <div class="avatar">
+    <img src="images/profile.jpg">
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <p class="section-sub">Academic Background</p>
+
+  <div class="edu-wrapper">
+    <div class="edu-card">
+      <h3>Mansoura University</h3>
+      <div class="edu-date">10/2022 – 07/2026</div>
+      <p>Faculty of Computer & Information Sciences</p>
+    </div>
+
+    <div class="edu-card">
+      <h3>NTI Training</h3>
+      <div class="edu-date">12/2025 – 02/2026</div>
+      <p>Mobile Development Using Flutter</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-grid">
+    <div class="skill">Flutter</div>
+    <div class="skill">Firebase</div>
+    <div class="skill">BLOC / Cubit</div>
+    <div class="skill">Provider</div>
+    <div class="skill">RESTful APIs</div>
+    <div class="skill">SQLite</div>
+    <div class="skill">Git & GitHub</div>
+    <div class="skill">Clean Architecture</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-grid">
+    <div class="project">
+      <h4>Doc Doc</h4>
+      <p>Medical booking app integrating APIs with Provider state management.</p>
+    </div>
+
+    <div class="project">
+      <h4>NewsBee</h4>
+      <p>News app with RESTful API and multi-language localization.</p>
+    </div>
+
+    <div class="project">
+      <h4>MovieVerse</h4>
+      <p>Movie discovery app integrating TMDB API with modular architecture.</p>
+    </div>
+
+    <div class="project">
+      <h4>Expenzo</h4>
+      <p>Expense tracking app with offline storage using Sqflite.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact</h2>
+
+  <a href="mailto:myrnanader4@gmail.com">myrnanader4@gmail.com</a>
+  <a href="tel:01006756142">01006756142</a>
+  <a href="https://github.com/Myrnanader" target="_blank">GitHub</a>
+  <a href="https://www.linkedin.com/in/myrna-nader/" target="_blank">LinkedIn</a>
+</section>
+
+</main>
+
+<footer style="text-align:center;padding:20px;color:#fbcfe8">
+© 2026 Myrna Nader — Flutter Developer
+</footer>
+
+</body>
+</html>
